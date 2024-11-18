@@ -1,4 +1,4 @@
-## GUIDE Comment aller sur l'emploi du temps sur l'ENT 
+## GUIDE Comment aller sur les absences sur l'ENT 
 
 # I) Allumer le pc et se connecter avec vos identifiants
 
@@ -60,10 +60,11 @@
    
     4)Appyez sur la fleche 
 
-![ba](https://github.com/user-attachments/assets/5d7a372f-62d1-4693-82cc-d5efe5dd4357)
+
+
+
+![Capture d’écran 2024-11-19 000146](https://github.com/user-attachments/assets/ab22616c-5299-4c01-a6f4-3f4e8b302c38)
 
 
 
 
-## VOICI VOTRE EMPLOI DU TEMPS!!!!!!!!!!!
-![e](https://github.com/user-attachments/assets/f5389563-38f8-43bb-aadf-f747c39c479e)
